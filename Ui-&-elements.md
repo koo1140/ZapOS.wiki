@@ -17,7 +17,7 @@
 - **Y Pos2**: The Y coordinate of the end position (relevant for lines).
 - **Width**: The width of the element (relevant for rectangles).
 - **Height**: The height of the element (relevant for rectangles).
-- **Color ID**: An identifier for the color of the element.
+- **Color ID**: An identifier for the color of the element (0-100).
 - **Color Saturation**: The saturation of the color.
 - **Brightness**: The brightness of the color.
 - **Opacity/Transparency**: The opacity level of the element (0-100).
