@@ -9,7 +9,7 @@ Math formulas:
 
 - `+` `add`
 - `-` `substract`
-- `:` (/) `divide`
+- `:` `divide`
 - `*` `multiply`
 - `mod` `mod`
 
