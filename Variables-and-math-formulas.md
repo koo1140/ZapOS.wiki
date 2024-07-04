@@ -19,3 +19,4 @@ Example Script(s):
 - `$30/-/10` returns `20`
 
 > Notice we separate with `/` and start with `$` (to indicate we want to run a script)
+> You can have as long scripts as you want.
