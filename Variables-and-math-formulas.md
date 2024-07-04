@@ -7,11 +7,11 @@ Built in Variables available:
 
 Math formulas:
 
-- + `add`
-- - `substract`
-- : (/) `divide`
-- * `multiply`
-- mod `mod`
+- `+` `add`
+- `-` `substract`
+- `:` (/) `divide`
+- `*` `multiply`
+- `mod` `mod`
 
 Example Script(s):
 
